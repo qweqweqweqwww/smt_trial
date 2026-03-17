@@ -1,0 +1,8 @@
+let counter = 0
+
+export function generateId(prefix: string): string {
+  counter += 1
+  const randomPart = Math.random().toString(36).slice(2, 7)
+  return `${prefix}_${Date.now().toString(36)}_${randomPart}_${counter}`
+}
+
